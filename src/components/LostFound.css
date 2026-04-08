@@ -1,0 +1,284 @@
+.lostfound-page {
+  background: linear-gradient(to bottom, #f5f7fb, #ffffff);
+  padding-bottom: 80px;
+}
+
+.lostfound-content {
+  padding: 16px 12px 12px;
+}
+
+.lostfound-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #4a4a4a;
+  margin: 0 0 8px 0;
+}
+
+.lostfound-subtitle {
+  line-height: 1.45;
+  margin-top: 0;
+}
+
+.lostfound-search {
+  margin-bottom: 10px;
+}
+
+.lostfound-search-input {
+  font-size: 0.9rem;
+}
+
+.lostfound-search-input:focus {
+  box-shadow: none;
+}
+
+.lostfound-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0 14px;
+}
+
+.lostfound-chip {
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+.lostfound-chip-active {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+.lostfound-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  margin-bottom: 20px;
+  user-select: none;
+}
+
+.lostfound-toggle:focus-visible {
+  outline: 2px solid #0d6efd;
+  outline-offset: 2px;
+}
+
+.toggle-label {
+  font-size: 0.9rem;
+  color: #888888;
+  font-weight: 500;
+}
+
+.pets-adoption-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.pets-adoption-tab {
+  flex: 1;
+  min-width: 140px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #dee2e6;
+  background: #fff;
+  color: #495057;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.pets-adoption-tab:hover {
+  border-color: #adb5bd;
+  color: #212529;
+}
+
+.pets-adoption-tab--active {
+  background: #0d6efd;
+  border-color: #0d6efd;
+  color: #fff;
+}
+
+.pets-adoption-tab--active:hover {
+  background: #0b5ed7;
+  border-color: #0b5ed7;
+  color: #fff;
+}
+
+.toggle-label.active {
+  color: #000000;
+}
+
+.toggle-pill {
+  position: absolute;
+  right: 8px;
+  width: 44px;
+  height: 22px;
+  background-color: #d0d0d0;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  transition: background-color 0.2s ease;
+}
+
+.toggle-pill.left {
+  justify-content: flex-start;
+}
+
+.toggle-pill.right {
+  justify-content: flex-end;
+}
+
+.toggle-knob {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #000000;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.lostfound-page.lost-mode .toggle-pill {
+  background-color: #ffdde0;
+}
+
+.lostfound-page.lost-mode .toggle-knob {
+  background-color: #d32f2f;
+}
+
+.lostfound-page.found-mode .toggle-pill {
+  background-color: #c8e6c9;
+}
+
+.lostfound-page.found-mode .toggle-knob {
+  background-color: #2e7d32;
+}
+
+.lostfound-card {
+  background-color: #f7f7f7;
+  border-radius: 16px;
+  padding: 16px 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.lostfound-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.lostfound-item {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  padding: 16px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.lostfound-item-media {
+  flex-shrink: 0;
+  width: 108px;
+}
+
+.lostfound-thumb {
+  width: 108px;
+  height: 108px;
+  min-width: 108px;
+  border-radius: 12px;
+  object-fit: cover;
+  background-color: #e8eaed;
+  border: 1px solid #e0e0e0;
+  display: block;
+}
+
+.lostfound-image-placeholder {
+  width: 108px;
+  height: 108px;
+  min-width: 108px;
+  border-radius: 12px;
+  background-color: #e8eaed;
+  border: 1px solid #dee2e6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9aa0a6;
+}
+
+.lostfound-image-placeholder--pet {
+  background: linear-gradient(145deg, #f0f4f8, #e2e8f0);
+  color: #7c8a9a;
+}
+
+.lostfound-placeholder-icon {
+  opacity: 0.85;
+  width: 40px;
+  height: 40px;
+}
+
+.lostfound-item:hover {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+.lostfound-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  color: #555555;
+  padding-top: 2px;
+}
+
+.lostfound-meta-label {
+  line-height: 1.35;
+  font-size: 0.85rem;
+}
+
+.lostfound-meta-title {
+  font-size: 1rem;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+
+.lostfound-description {
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.lostfound-meta-row .badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.lostfound-footnote {
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+  .lostfound-content {
+    padding: 20px 16px 16px;
+  }
+
+  .lostfound-title {
+    font-size: 1.5rem;
+  }
+}
+

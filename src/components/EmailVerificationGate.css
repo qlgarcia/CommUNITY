@@ -1,0 +1,119 @@
+.email-verify-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.email-verify-card {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 24px 24px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+}
+
+.email-verify-title {
+  margin: 0 0 12px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+}
+
+.email-verify-text {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: #444;
+  text-align: center;
+}
+
+.email-verify-text.small {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.email-verify-email {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1565c0;
+  text-align: center;
+  word-break: break-all;
+}
+
+.email-verify-banner {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.email-verify-banner-success {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.email-verify-banner-error {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.email-verify-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.email-verify-btn {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.email-verify-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.email-verify-btn-primary {
+  background: #1976d2;
+  color: #fff;
+}
+
+.email-verify-btn-primary:hover:not(:disabled) {
+  background: #1565c0;
+}
+
+.email-verify-btn-secondary {
+  background: #f0f0f0;
+  color: #222;
+}
+
+.email-verify-btn-secondary:hover:not(:disabled) {
+  background: #e0e0e0;
+}
+
+.email-verify-btn-ghost {
+  background: transparent;
+  color: #666;
+  text-decoration: underline;
+}
+
+.email-verify-btn-ghost:hover:not(:disabled) {
+  color: #333;
+}

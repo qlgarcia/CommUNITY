@@ -1,0 +1,57 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 70px; /* Ensure this height is known */
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  /* Ensure it is ALWAYS on top of the news section */
+  z-index: 1000; 
+  /* Support for iPhones/Androids with gesture bars */
+  padding-bottom: env(safe-area-inset-bottom); 
+}
+
+.nav-icon-btn {
+  background: none;
+  border: none;
+  padding: 8px 24px;
+  cursor: pointer;
+  color: #666666;
+  transition: color 0.2s ease;
+}
+
+.nav-icon-btn-bell {
+  position: relative;
+}
+
+.nav-notification-badge {
+  position: absolute;
+  top: -2px;
+  right: 10px;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #d32f2f;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  padding: 0 4px;
+}
+
+.nav-icon-btn:hover {
+  color: #000000;
+}
+
+.nav-icon-btn:active {
+  color: #2196f3;
+}
+
+.nav-icon-active {
+  color: #000000;
+}

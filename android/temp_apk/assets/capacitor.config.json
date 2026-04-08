@@ -1,0 +1,12 @@
+{
+	"appId": "com.anuar.community",
+	"appName": "Community",
+	"webDir": "build",
+	"plugins": {
+		"FirebaseAuthentication": {
+			"providers": [
+				"google.com"
+			]
+		}
+	}
+}

@@ -1,0 +1,115 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+
+    function isAdmin() {
+      return request.auth != null && (
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        (
+          exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+          get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isAdmin == true
+        )
+      );
+    }
+
+    match /admins/{adminId} {
+      allow read: if request.auth != null && request.auth.uid == adminId;
+      allow write: if false;
+    }
+
+    match /users/{userId} {
+      allow read: if request.auth != null
+        && (request.auth.uid == userId || isAdmin());
+
+      allow create: if request.auth != null && request.auth.uid == userId
+        && (
+          isAdmin() ||
+          !('isAdmin' in request.resource.data) ||
+          request.resource.data.isAdmin == false
+        );
+
+      allow create: if isAdmin();
+
+      allow update: if request.auth != null && request.auth.uid == userId
+        && (
+          isAdmin() ||
+          !request.resource.data.diff(resource.data).affectedKeys().hasAny(['isAdmin'])
+        );
+
+      allow update: if isAdmin();
+
+      allow delete: if isAdmin();
+    }
+
+    match /report_violations/{reportId} {
+      allow read: if request.auth != null
+        && (resource.data.user_id == request.auth.uid || isAdmin());
+
+      allow create: if request.auth != null
+        && request.resource.data.user_id == request.auth.uid
+        && request.resource.data.report_id == reportId
+        && request.resource.data.status == 'Pending';
+
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    match /animal_reports/{reportId} {
+      allow read: if request.auth != null
+        && (resource.data.user_id == request.auth.uid || isAdmin());
+
+      allow create: if request.auth != null
+        && request.resource.data.user_id == request.auth.uid
+        && request.resource.data.report_id == reportId
+        && request.resource.data.status == 'Pending';
+
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+   
+    match /lost_found_items/{itemId} {
+      allow read: if request.auth != null;
+
+      allow create: if isAdmin()
+        || (
+          request.auth != null
+          && request.resource.data.item_id == itemId
+          && request.resource.data.record_type == 'missing_pet'
+          && request.resource.data.user_id == request.auth.uid
+          && request.resource.data.status == 'Open'
+        );
+
+      allow update, delete: if isAdmin();
+    }
+
+
+    match /community_feeds/{feedId} {
+      allow read: if request.auth != null;
+      allow create, update, delete: if isAdmin();
+    }
+
+    
+    match /admin_logs/{logId} {
+      allow read, create: if isAdmin();
+      allow update, delete: if false;
+    }
+
+    match /user_notifications/{notificationId} {
+      allow read: if request.auth != null
+        && (resource.data.user_id == request.auth.uid || isAdmin());
+
+      allow create: if isAdmin();
+
+     
+      allow update: if request.auth != null
+        && resource.data.user_id == request.auth.uid
+        && request.resource.data.user_id == resource.data.user_id
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['is_read'])
+        && request.resource.data.is_read == true;
+
+      allow delete: if false;
+    }
+  }
+}

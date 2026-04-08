@@ -1,0 +1,575 @@
+.login-screen {
+  position: fixed;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+
+.login-border-top {
+  position: fixed;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 4px !important;
+  background-color: #2196F3 !important;
+  z-index: 10000 !important;
+}
+
+
+.login-border-left {
+  position: fixed;
+  top: 0 !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  width: 4px !important;
+  background-color: #2196F3 !important;
+  z-index: 10000 !important;
+}
+
+.login-border-right {
+  position: fixed;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 4px !important;
+  background-color: #2196F3 !important;
+  z-index: 10000 !important;
+}
+
+.login-border-bottom {
+  position: fixed;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 4px !important;
+  background-color: #2196F3 !important;
+  z-index: 10000 !important;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100%;
+  box-sizing: border-box;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.login-branding {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 60px;
+  padding-top: 20px;
+}
+
+.login-icon-container {
+  margin-bottom: 25px;
+}
+
+.login-icon {
+  display: block;
+  width: 18rem;
+  height: auto;
+}
+
+.login-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 700;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+  letter-spacing: -1px;
+}
+
+.login-title-comm {
+  font-size: 2.2rem;
+  display: inline-block;
+}
+
+.login-title-unity {
+  font-size: 2.8rem;
+  display: inline-block;
+  font-weight: 700;
+  position: relative;
+}
+
+
+.login-title-unity::first-letter {
+  display: inline-block;
+  position: relative;
+}
+
+.login-tagline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 15px 0 0 0;
+  padding: 0;
+}
+
+/* Deep “java” black — primary login actions */
+.login-actions {
+  --login-java-black: #0a0a0a;
+  --login-java-black-hover: #1a1a1a;
+  --login-java-black-active: #050505;
+  --login-java-border: #0a0a0a;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 40px;
+}
+
+.login-banner-error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(220, 53, 69, 0.15);
+  color: #b02a37;
+  font-size: 0.875rem;
+  text-align: center;
+  line-height: 1.35;
+}
+
+/* Compact Google sign-in (icon only) */
+.login-google-row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.login-google-row-after-or {
+  margin-top: 4px;
+  margin-bottom: 0;
+}
+
+.login-google-icon-btn {
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border-radius: 14px;
+  border: 1px solid #e0e0e0;
+  background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.login-google-icon-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.35), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.login-google-icon-btn:hover:not(:disabled) {
+  background: #f8f8f8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.login-google-icon-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.login-google-icon-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.login-google-loading {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #e8e8e8;
+  border-top-color: #4285f4;
+  border-radius: 50%;
+  animation: login-google-spin 0.65s linear infinite;
+}
+
+@keyframes login-google-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0 8px;
+  font-size: 0.8rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.login-divider::before,
+.login-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.login-divider span {
+  flex-shrink: 0;
+}
+
+.login-email-modal.custom-modal {
+  max-width: 360px;
+}
+
+.login-email-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+.login-email-tab {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 0.875rem;
+  border: none;
+  background: #1c1c1c;
+  color: #aaa;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.login-email-tab.active {
+  background: #2c2c2c;
+  color: #fff;
+  font-weight: 600;
+}
+
+.login-email-label {
+  display: block;
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+.login-email-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  background: #1c1c1c;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.login-email-input:focus {
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.45);
+}
+
+.login-actions .login-button {
+  width: 100%;
+  padding: 16px 24px;
+  background-color: var(--login-java-black);
+  border: 1px solid var(--login-java-border);
+  border-radius: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #ffffff;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease,
+    opacity 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+.login-actions .btn.btn-dark.login-button {
+  background-color: var(--login-java-black) !important;
+  border-color: var(--login-java-border) !important;
+  color: #ffffff !important;
+}
+
+.login-actions .login-button:hover:not(:disabled) {
+  background-color: var(--login-java-black-hover);
+  border-color: var(--login-java-black-hover);
+}
+
+.login-actions .btn.btn-dark.login-button:hover:not(:disabled) {
+  background-color: var(--login-java-black-hover) !important;
+  border-color: var(--login-java-black-hover) !important;
+  color: #ffffff !important;
+}
+
+.login-actions .login-button:active:not(:disabled) {
+  background-color: var(--login-java-black-active);
+  border-color: var(--login-java-black-active);
+  transform: scale(0.98);
+}
+
+.login-actions .login-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.3);
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 30px 20px;
+  }
+  
+  .login-branding {
+    margin-bottom: 50px;
+  }
+  
+  .login-title-comm {
+    font-size: 1.8rem;
+  }
+  
+  .login-title-unity {
+    font-size: 2.3rem;
+  }
+  
+  .login-tagline {
+    font-size: 0.9rem;
+  }
+  
+  .login-icon-container {
+    margin-bottom: 20px;
+  }
+  
+  .login-actions .login-button {
+    padding: 14px 20px;
+    font-size: 0.95rem;
+  }
+  
+  .login-actions {
+    gap: 14px;
+  }
+}
+
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .login-title-comm {
+    font-size: 2rem;
+  }
+  
+  .login-title-unity {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 769px) {
+  .login-container {
+    max-width: 450px;
+  }
+}
+
+
+
+
+.custom-modal {
+  background-color: #000000;
+  width: 90%;
+  max-width: 320px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  color: white;
+  animation: fadeIn 0.3s ease;
+}
+
+.custom-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+
+.phone-input-group {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  background: #1C1C1C;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.country-code {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px;
+  background: #2C2C2C;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.flag-icon {
+  width: 18px;
+  height: 12px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.phone-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 12px;
+  color: white;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  gap: 12px;
+}
+
+.dev-icon {
+  font-size: 4rem;
+}
+
+
+.qc-modal-bg {
+  position: relative;
+  background-color: #000000;
+  background-repeat: no-repeat;
+  background-position: right bottom; 
+  background-size: 140px;           
+  overflow: hidden;
+}
+.qc-overlay-content {
+  position: relative;
+  z-index: 2;
+}
+
+
+.qc-modal-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to left,                     
+    rgba(0, 0, 0, 0.9) 60%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+  pointer-events: none;          
+  z-index: 1;
+}
+
+.recaptcha-container-login {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.otp-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.otp-container-6 {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.otp-container-6 .otp-input {
+  width: 40px;
+  height: 50px;
+  font-size: 1.25rem;
+}
+
+.otp-input {
+  width: 45px;
+  height: 55px;
+  text-align: center;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  border: none;
+  background: #1C1C1C;
+  color: white;
+  outline: none;
+}
+
+.resend-text {
+  font-size: 0.85rem;
+  color: #CCCCCC;
+}
+
+.resend-link {
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  background: none;
+  border: none;
+  text-decoration: underline;
+  font-size: inherit;
+}
+
+.resend-link:hover {
+  text-decoration: underline;
+  color: #e3f2fd;
+}
+
+.resend-link:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,107 @@
+.aboutus-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eef6ff 0%, #ffffff 52%, #ffffff 100%);
+  padding: 24px 16px 108px;
+  box-sizing: border-box;
+}
+
+.aboutus-content {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: left;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  color: #1d2433;
+  line-height: 1.65;
+  background: #ffffff;
+  border: 1px solid #e7edf6;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(18, 42, 76, 0.08);
+  padding: 24px 20px;
+}
+
+.aboutus-main-title {
+  font-size: 1.95rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #0f172a;
+  margin: 0 0 14px;
+  line-height: 1.2;
+}
+
+.aboutus-main-title::after {
+  content: '';
+  display: block;
+  width: 72px;
+  height: 4px;
+  border-radius: 999px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, #1976d2, #64b5f6);
+}
+
+.aboutus-section-title {
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 24px 0 12px;
+}
+
+.aboutus-lead {
+  font-size: 1.02rem;
+  color: #27364a;
+  margin: 0 0 14px;
+}
+
+.aboutus-content p {
+  margin: 0 0 14px;
+  font-size: 0.97rem;
+  color: #334155;
+}
+
+.aboutus-feature-list {
+  margin: 0 0 8px;
+  padding-left: 1.15rem;
+}
+
+.aboutus-feature-list li {
+  margin-bottom: 12px;
+  font-size: 0.96rem;
+  color: #334155;
+}
+
+.aboutus-feature-list strong {
+  color: #0b1220;
+}
+
+.aboutus-closing {
+  margin-bottom: 0 !important;
+}
+
+@media (max-width: 480px) {
+  .aboutus-page {
+    padding: 16px 12px 102px;
+  }
+
+  .aboutus-content {
+    border-radius: 14px;
+    padding: 18px 14px;
+  }
+
+  .aboutus-main-title {
+    font-size: 1.55rem;
+  }
+
+  .aboutus-main-title::after {
+    width: 60px;
+    margin-top: 8px;
+  }
+
+  .aboutus-section-title {
+    font-size: 1.12rem;
+  }
+
+  .aboutus-content p,
+  .aboutus-feature-list li {
+    font-size: 0.92rem;
+  }
+}

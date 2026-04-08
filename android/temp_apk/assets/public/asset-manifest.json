@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.290bb6b5.css",
+    "main.js": "/static/js/main.cdf37607.js",
+    "static/js/498.00fb6dc7.chunk.js": "/static/js/498.00fb6dc7.chunk.js",
+    "static/js/453.d35b731b.chunk.js": "/static/js/453.d35b731b.chunk.js",
+    "static/media/trafficAdvisory.jpg": "/static/media/trafficAdvisory.388b534496821fe6165c.jpg",
+    "static/media/logoCommUNITY.png": "/static/media/logoCommUNITY.91a107065c516cec7f08.png",
+    "static/media/modal-sorry.png": "/static/media/modal-sorry.dbd23975a3dc113b0372.png",
+    "static/media/ph-flag.png": "/static/media/ph-flag.afa14ca98bed228e54e8.png",
+    "index.html": "/index.html",
+    "main.290bb6b5.css.map": "/static/css/main.290bb6b5.css.map",
+    "main.cdf37607.js.map": "/static/js/main.cdf37607.js.map",
+    "498.00fb6dc7.chunk.js.map": "/static/js/498.00fb6dc7.chunk.js.map",
+    "453.d35b731b.chunk.js.map": "/static/js/453.d35b731b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.290bb6b5.css",
+    "static/js/main.cdf37607.js"
+  ]
+}

@@ -1,0 +1,65 @@
+.communityfeed-page {
+  /* This height is set by your global scrollable-page-container */
+  /* but we add extra padding here to be safe */
+  padding-bottom: 120px !important; 
+  box-sizing: border-box; /* CRITICAL: Includes padding in height */
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.communityfeed-content {
+  max-width: 600px;
+  margin: 0 auto;
+  /* Remove any height: 100% from here if it exists */
+}
+
+.communityfeed-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #333333;
+  margin: 0 0 20px 0;
+}
+
+.communityfeed-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.communityfeed-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.communityfeed-body {
+  padding: 16px 18px 18px;
+}
+
+.communityfeed-heading {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #222222;
+}
+
+.communityfeed-text {
+  font-size: 0.9rem;
+  color: #555555;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .communityfeed-page {
+    padding: 20px 12px;
+  }
+
+  .communityfeed-title {
+    font-size: 1.5rem;
+  }
+}
+
